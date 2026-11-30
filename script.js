@@ -103,6 +103,4 @@ filterButtons.forEach(btn => {
         render();
     });
 });
-
-// Initialisation au chargement
 render();
