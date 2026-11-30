@@ -9,7 +9,6 @@ const taskList = document.getElementById('taskList');
 const taskCounter = document.getElementById('taskCounter');
 const filterButtons = document.querySelectorAll('.filter-btn');
 
-// 3. FONCTIONS MÉTIER (Logique pure)
 function saveAndRender() {
     localStorage.setItem('tasks', JSON.stringify(tasks));
     render();
@@ -17,7 +16,7 @@ function saveAndRender() {
 
 function addTask(text) {
     const newTask = {
-        id: Date.now(), // Identifiant unique basé sur le timestamp
+        id: Date.now(), 
         text: text.trim(),
         completed: false
     };
@@ -104,6 +103,4 @@ filterButtons.forEach(btn => {
         render();
     });
 });
-
-// Initialisation au chargement
 render();
