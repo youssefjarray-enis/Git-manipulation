@@ -3,22 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ma Liste de Tâches</title>
-    <!-- Lien vers le fichier CSS -->
+    <title>Gestionnaire de Tâches Pro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <main class="container">
+        <h1>Mes Tâches</h1>
+        
+        <!-- Utilisation d'un formulaire sémantique -->
+        <form id="taskForm" class="input-group">
+            <input type="text" id="taskInput" placeholder="Nouvelle tâche..." aria-label="Nouvelle tâche" required>
+            <button type="submit" id="addBtn">Ajouter</button>
+        </form>
 
-    <div class="container">
-        <h2>Mes Tâches</h2>
-        <div class="input-group">
-            <input type="text" id="taskInput" placeholder="Ajouter une tâche...">
-            <button id="addBtn">Ajouter</button>
+        <!-- Barre de filtres -->
+        <div class="filters" role="group" aria-label="Filtrer les tâches">
+            <button class="filter-btn active" data-filter="all">Toutes</button>
+            <button class="filter-btn" data-filter="active">À faire</button>
+            <button class="filter-btn" data-filter="completed">Terminées</button>
         </div>
-        <ul id="taskList"></ul>
-    </div>
 
-    <!-- Lien vers le fichier JavaScript -->
+        <ul id="taskList"></ul>
+        
+        <footer class="status-bar">
+            <span id="taskCounter">0 tâche restante</span>
+        </footer>
+    </main>
+
     <script src="script.js"></script>
 </body>
 </html>
